@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Logowanie17._2.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+            VerticalOptions="Center"
+            HorizontalOptions="Center">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                HorizontalOptions="Center"
+                />
+
+            <Label
+                Text="Zaloguj sie"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Entry
+                Placeholder="Email"
+                Keyboard="Email"
+                />
+            <Entry
+                Placeholder="Password"
+                IsPassword="True"
+                />
+
+            <Button
+                Text="Zaloguj" 
+                />
+            <Label
+                Text="Nie masz konta? zarejstruj sie"
+                TextColor="Blue"
+                HorizontalOptions="Center"
+                />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
